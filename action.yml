@@ -25,6 +25,7 @@ inputs:
     description: 'The number of the pull request to check.'
     default: ${{ github.event.pull_request.number }}
 runs:
+  # https://github.com/actions/runner/issues/4871
   using: 'node24'
   main: 'dist/main.js'
 branding:
